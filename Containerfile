@@ -1,4 +1,4 @@
-FROM quay.io/fedora/python-313:20261125@sha256:36a47830ec8073556f5ddc3b8e33427c719de1eddaf13606e2c03a4fd27fb38b AS builder
+FROM quay.io/fedora/python-313:20261216@sha256:e50893764f1e0caf9cb4077169d9720791982d9478fe3852c15e32147cc464ca AS builder
 
 # builder should use root to install/create all files
 USER root
