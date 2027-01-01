@@ -25,7 +25,7 @@ include:
 
 unittests:
   image:
-    name: quay.io/fedora/python-313:latest@sha256:36a47830ec8073556f5ddc3b8e33427c719de1eddaf13606e2c03a4fd27fb38b
+    name: quay.io/fedora/python-313:latest@sha256:e50893764f1e0caf9cb4077169d9720791982d9478fe3852c15e32147cc464ca
   stage: test
   script:
     - pip install tox
